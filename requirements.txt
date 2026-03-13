@@ -1,0 +1,3 @@
+-r backend/requirements.txt
+dash>=3.0,<4.0
+plotly>=6.0,<7.0
